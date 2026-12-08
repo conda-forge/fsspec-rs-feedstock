@@ -1,5 +1,5 @@
 context:
-  version: "0.4.1"
+  version: "0.5.0"
 
 package:
   name: fsspec-rs
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/f/fsspec_rs/fsspec_rs-${{ version }}.tar.gz
-  sha256: 5bcc22ca913d274270a759f0b23dc92f26bae566b138b30b9b4899c98f85b7b2
+  sha256: 96d41bee26b01556729c321dd174f1475cfcf5ce63c8907b670fee622b6112f9
 
 build:
   number: 0
