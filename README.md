@@ -3,11 +3,26 @@ About fsspec-rs-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/fsspec-rs-feedstock/blob/main/LICENSE.txt)
 
+
+About fsspec-rs
+---------------
+
 Home: https://github.com/1kbgz/fsspec-rs
 
 Package license: Apache-2.0
 
-Summary: fsspec-compatible backends with Rust accleration
+Summary: fsspec-compatible backends with Rust acceleration
+
+Development: https://github.com/1kbgz/fsspec-rs
+
+About libfsspec
+---------------
+
+Home: https://github.com/1kbgz/fsspec-rs
+
+Package license: Apache-2.0
+
+Summary: C library for filesystem access and the fsspec-rs registry
 
 Development: https://github.com/1kbgz/fsspec-rs
 
@@ -36,17 +51,17 @@ Current build status
         <table>
           <thead><tr><th>Variant</th><th>Status</th></tr></thead>
           <tbody><tr>
-              <td>osx_64_is_python_mintruepython3.11.____cpython</td>
+              <td>osx_64</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=27947&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/fsspec-rs-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_is_python_mintruepython3.11.____cpython" alt="variant">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/fsspec-rs-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_" alt="variant">
                 </a>
               </td>
             </tr><tr>
-              <td>osx_arm64_is_python_mintruepython3.11.____cpython</td>
+              <td>osx_arm64</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=27947&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/fsspec-rs-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_is_python_mintruepython3.11.____cpython" alt="variant">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/fsspec-rs-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_" alt="variant">
                 </a>
               </td>
             </tr>
@@ -63,6 +78,7 @@ Current release info
 | Name | Downloads | Version | Platforms |
 | --- | --- | --- | --- |
 | [![Conda Recipe](https://img.shields.io/badge/recipe-fsspec--rs-green.svg)](https://anaconda.org/conda-forge/fsspec-rs) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/fsspec-rs.svg)](https://anaconda.org/conda-forge/fsspec-rs) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/fsspec-rs.svg)](https://anaconda.org/conda-forge/fsspec-rs) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/fsspec-rs.svg)](https://anaconda.org/conda-forge/fsspec-rs) |
+| [![Conda Recipe](https://img.shields.io/badge/recipe-libfsspec-green.svg)](https://anaconda.org/conda-forge/libfsspec) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/libfsspec.svg)](https://anaconda.org/conda-forge/libfsspec) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/libfsspec.svg)](https://anaconda.org/conda-forge/libfsspec) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/libfsspec.svg)](https://anaconda.org/conda-forge/libfsspec) |
 
 Installing fsspec-rs
 ====================
@@ -81,7 +97,7 @@ How to use
 <summary>With conda</summary>
 
 ```
-conda install fsspec-rs
+conda install fsspec-rs libfsspec
 ```
 
 </details>
@@ -90,7 +106,7 @@ conda install fsspec-rs
 <summary>With mamba</summary>
 
 ```
-mamba install fsspec-rs
+mamba install fsspec-rs libfsspec
 ```
 
 </details>
@@ -100,9 +116,9 @@ mamba install fsspec-rs
 
 ```
 # for adding to your local project
-pixi add fsspec-rs
+pixi add fsspec-rs libfsspec
 # for installing globally
-pixi global install fsspec-rs
+pixi global install fsspec-rs libfsspec
 ```
 
 </details>
