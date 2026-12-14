@@ -1,5 +1,5 @@
 context:
-  version: "0.5.0"
+  version: "0.6.0"
 
 recipe:
   name: fsspec-rs
@@ -7,7 +7,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/f/fsspec_rs/fsspec_rs-${{ version }}.tar.gz
-  sha256: 96d41bee26b01556729c321dd174f1475cfcf5ce63c8907b670fee622b6112f9
+  sha256: 67a106dde85744c4fa16e1bb2746ea577a5bd57b9286b644cec54fc5c0465766
   patches:
     - conda-prefix.patch
 
